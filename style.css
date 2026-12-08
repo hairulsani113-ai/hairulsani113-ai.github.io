@@ -173,7 +173,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 400; }
   to { translate: 60px 0; }
 }
 
-/* ---------- Tumpukan foto ---------- */
+/* ---------- Karakter penyambut ---------- */
 .hero-art {
   height: 455px;
   position: relative;
@@ -201,96 +201,70 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 400; }
   border: 4px solid var(--grass-dark);
   box-sizing: content-box;
 }
-.orb-one { top: 120px; left: 6px; }
-.orb-two { bottom: 110px; right: 0; width: 10px; height: 10px; }
+.orb-one { top: 150px; left: 6px; }
+.orb-two { bottom: 120px; right: 0; width: 10px; height: 10px; }
 
-.photo-deck {
+.welcome {
   position: relative;
-  width: min(340px, 78%);
-  height: 390px;
-  touch-action: pan-y;
-  user-select: none;
-  -webkit-user-select: none;
-  cursor: grab;
-}
-.photo-deck:active { cursor: grabbing; }
-
-.photo-card {
-  position: absolute;
-  inset: 0;
-  margin: 0;
-  overflow: hidden;
-  border: 12px solid var(--stone);
-  outline: 4px solid var(--black);
-  background: var(--dirt);
-  box-shadow: 10px 10px 0 rgba(22, 40, 74, 0.3);
-  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.4s ease;
-  will-change: transform;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.photo-card img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  object-position: center;
-  pointer-events: none;
-}
-
-.photo-card[data-pos="0"] { z-index: 5; transform: none; opacity: 1; }
-.photo-card[data-pos="1"] { z-index: 4; transform: translate(16px, 10px) rotate(4deg) scale(0.96); opacity: 1; }
-.photo-card[data-pos="2"] { z-index: 3; transform: translate(-16px, 16px) rotate(-5deg) scale(0.93); opacity: 1; }
-.photo-card[data-pos="3"],
-.photo-card[data-pos="4"] { z-index: 2; transform: translateY(20px) scale(0.9); opacity: 0; }
-
-.photo-card.fly-out {
-  z-index: 6 !important;
-  opacity: 0 !important;
-  transform: translateX(calc(var(--fly, -1) * 130%)) rotate(calc(var(--fly, -1) * 14deg)) !important;
-}
-
-.carousel-arrow {
-  z-index: 8;
-  position: absolute;
-  top: 50%;
-  width: 46px;
-  height: 46px;
-  display: grid;
-  place-items: center;
-  padding-bottom: 4px;
-  border: 4px solid var(--black);
+.speech {
+  position: relative;
+  max-width: 270px;
+  margin-bottom: 20px;
+  padding: 14px 18px;
   background: var(--stone);
-  box-shadow: inset 3px 3px 0 #fff, inset -3px -3px 0 var(--stone-dark);
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  line-height: 1;
-  cursor: pointer;
-  transform: translateY(-50%);
+  color: #2b2b2b;
+  border: 4px solid var(--black);
+  box-shadow: inset 4px 4px 0 #fff, inset -4px -4px 0 var(--stone-dark);
+  font-size: 1.4rem;
+  line-height: 1.2;
+  text-align: center;
 }
-.carousel-arrow:hover { background: #dedede; }
-.carousel-arrow:active { transform: translateY(-46%); }
-.carousel-prev { left: -24px; }
-.carousel-next { right: -24px; }
-
-.photo-counter {
+.speech::after {
+  content: "";
   position: absolute;
-  z-index: 8;
-  right: 22px;
-  bottom: 24px;
-  padding: 4px 10px;
-  background: var(--black);
-  color: #fff;
-  font-size: 1.1rem;
-  letter-spacing: 0.08em;
+  left: calc(50% - 12px);
+  bottom: -16px;
+  width: 24px;
+  height: 12px;
+  background: var(--stone);
+  border: 4px solid var(--black);
+  border-top: 0;
+  box-shadow: inset -4px 0 0 var(--stone-dark);
 }
 
-.art-caption {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  font-size: 1.15rem;
-  text-align: right;
+.steve {
+  position: relative;
+  z-index: 2;
+  width: 150px;
+  height: 300px;
+  overflow: visible;
+}
+
+.wave-arm {
+  transform-box: view-box;
+  transform-origin: 14px 9px;
+  transform: rotate(-150deg);
+  animation: wave 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes wave {
+  from { transform: rotate(-135deg); }
+  to { transform: rotate(-170deg); }
+}
+
+.ground {
+  width: 280px;
+  height: 48px;
+  margin-top: -4px;
+  border: 4px solid var(--black);
+  background:
+    linear-gradient(var(--grass) 0 14px, var(--grass-dark) 14px 20px, var(--dirt) 20px 100%);
+  box-shadow: 10px 10px 0 rgba(22, 40, 74, 0.3);
 }
 
 /* ---------- Bagian umum ---------- */
@@ -479,6 +453,16 @@ h2 {
 }
 .contact-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 32px; }
 
+.contact-photo {
+  width: min(300px, 100%);
+  margin: 56px 0 0;
+  border: 12px solid var(--stone);
+  outline: 4px solid var(--black);
+  background: var(--dirt-dark);
+  box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.3);
+}
+.contact-photo img { width: 100%; height: auto; display: block; }
+
 .contact-gem {
   position: absolute;
   top: 90px;
@@ -522,11 +506,8 @@ h2 {
     padding-top: 50px;
     padding-bottom: 70px;
   }
-  .hero-art { height: 440px; max-width: 420px; width: 100%; margin: 0 auto; }
-  .photo-deck { width: min(300px, 75%); height: 365px; }
+  .hero-art { height: 450px; max-width: 420px; width: 100%; margin: 0 auto; }
   .sun { right: 20px; width: 70px; height: 70px; }
-  .carousel-prev { left: -16px; }
-  .carousel-next { right: -16px; }
 
   .content-section { padding-top: 60px; padding-bottom: 60px; }
   .intro-panel { padding: 28px 22px; }
@@ -552,7 +533,7 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .cloud { animation: none; }
-  .photo-card,
+  .wave-arm { animation: none; }
   .interest-card,
   .media-art,
   .mc-button,
