@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pribadi Sani — hobi, website favorit, dan kontak.">
+  <title>Sani | Website Pribadi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Bola pixel yang dipakai ulang di kartu hobi -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="pixel-ball" viewBox="0 0 10 10" shape-rendering="crispEdges">
+        <g fill="currentColor">
+          <rect x="3" y="0" width="4" height="1"/>
+          <rect x="1" y="1" width="8" height="1"/>
+          <rect x="0" y="2" width="10" height="6"/>
+          <rect x="1" y="8" width="8" height="1"/>
+          <rect x="3" y="9" width="4" height="1"/>
+        </g>
+        <g fill="#16284a">
+          <rect x="4" y="3" width="2" height="3"/>
+          <rect x="3" y="4" width="1" height="1"/>
+          <rect x="6" y="4" width="1" height="1"/>
+          <rect x="4" y="1" width="2" height="1"/>
+          <rect x="1" y="3" width="1" height="2"/>
+          <rect x="8" y="3" width="1" height="2"/>
+          <rect x="2" y="7" width="2" height="1"/>
+          <rect x="6" y="7" width="2" height="1"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Beranda Sani"><span>S</span></a>
+    <nav class="navigation" aria-label="Navigasi utama">
+      <a href="#introduction">Perkenalan</a>
+      <a href="#interest">Hobi</a>
+      <a href="#favorites">Website favorit</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section-shell" id="home">
+      <div class="cloud cloud-one" aria-hidden="true"></div>
+      <div class="cloud cloud-two" aria-hidden="true"></div>
+      <div class="cloud cloud-three" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <h1>Halo,<br>aku Sani!</h1>
+        <p class="hero-note">Selamat datang di duniaku. Di sini aku berbagi hal-hal yang aku suka: game, futsal, dan sepak bola.</p>
+        <a class="mc-button" href="#introduction">Kenalan dulu</a>
+      </div>
+
+      <div class="hero-art">
+        <div class="sun" aria-hidden="true"></div>
+        <span class="orb orb-one" aria-hidden="true"></span>
+        <span class="orb orb-two" aria-hidden="true"></span>
+
+        <div class="photo-deck" id="photoDeck" role="group" aria-roledescription="carousel" aria-label="Tumpukan foto Sani">
+          <figure class="photo-card" data-pos="0"><img src="foto1.jpeg" width="340" height="390" alt="Sani — foto 1 dari 5" draggable="false"></figure>
+          <figure class="photo-card" data-pos="1"><img src="foto2.jpeg" width="340" height="390" alt="Sani — foto 2 dari 5" draggable="false" loading="lazy"></figure>
+          <figure class="photo-card" data-pos="2"><img src="foto3.jpeg" width="340" height="390" alt="Sani — foto 3 dari 5" draggable="false" loading="lazy"></figure>
+          <figure class="photo-card" data-pos="3"><img src="foto4.jpeg" width="340" height="390" alt="Sani — foto 4 dari 5" draggable="false" loading="lazy"></figure>
+          <figure class="photo-card" data-pos="4"><img src="foto5.jpeg" width="340" height="390" alt="Sani — foto 5 dari 5" draggable="false" loading="lazy"></figure>
+
+          <button class="carousel-arrow carousel-prev" id="prevPhoto" type="button" aria-label="Foto sebelumnya">‹</button>
+          <button class="carousel-arrow carousel-next" id="nextPhoto" type="button" aria-label="Foto berikutnya">›</button>
+          <div class="photo-counter" id="photoCounter" aria-live="polite">01 / 05</div>
+        </div>
+
+        <p class="art-caption">Koleksi momen-momenku</p>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="content-section" id="introduction">
+      <div class="section-shell">
+        <div class="panel intro-panel">
+          <div class="intro-layout">
+            <div>
+              <h2>Namaku Sani.</h2>
+            </div>
+            <div class="intro-text">
+              <p class="large-copy">Aku suka main game, futsal, dan main bola.</p>
+              <p>Ini pojok kecilku di internet. Di sini aku memperkenalkan diri, mengumpulkan hobi, dan mencatat perjalananku belajar membuat website.</p>
+            </div>
+          </div>
+          <ul class="slot-row" aria-label="Julukan">
+            <li class="slot">Gamer</li>
+            <li class="slot">Pemain futsal</li>
+            <li class="slot">Pecinta bola</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERESTS -->
+    <section class="content-section interest-section" id="interest">
+      <div class="section-shell">
+        <div class="section-heading">
+          <h2>Hal yang aku suka</h2>
+          <p class="heading-aside">Tiga hal yang bikin hari-hariku seru.</p>
+        </div>
+
+        <div class="interest-grid">
+          <!-- Main game -->
+          <article class="panel interest-card">
+            <div class="interest-media media-game">
+              <svg class="media-art" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">
+                <rect width="8" height="8" fill="#5da832"/>
+                <g fill="#7cc34a">
+                  <rect x="0" y="0" width="2" height="1"/><rect x="5" y="1" width="2" height="1"/>
+                  <rect x="0" y="5" width="1" height="2"/><rect x="7" y="4" width="1" height="3"/>
+                </g>
+                <g fill="#16284a">
+                  <rect x="1" y="2" width="2" height="2"/>
+                  <rect x="5" y="2" width="2" height="2"/>
+                  <rect x="3" y="4" width="2" height="1"/>
+                  <rect x="2" y="5" width="4" height="3"/>
+                </g>
+                <rect x="3" y="6" width="2" height="2" fill="#5da832"/>
+              </svg>
+              <span class="media-shadow" aria-hidden="true"></span>
+            </div>
+            <div class="interest-body">
+              <h3>Main game</h3>
+              <p>Berpetualang, membangun, dan menyelesaikan tantangan bareng teman.</p>
+              <span class="card-tag">Mode: Survival</span>
+            </div>
+          </article>
+
+          <!-- Futsal -->
+          <article class="panel interest-card">
+            <div class="interest-media media-futsal">
+              <svg class="media-art ball-orange" viewBox="0 0 10 10" aria-hidden="true"><use href="#pixel-ball"/></svg>
+              <span class="media-shadow" aria-hidden="true"></span>
+            </div>
+            <div class="interest-body">
+              <h3>Futsal</h3>
+              <p>Main cepat di lapangan kecil, passing rapat, dan kerja sama tim.</p>
+              <span class="card-tag">Mode: Tim</span>
+            </div>
+          </article>
+
+          <!-- Main bola -->
+          <article class="panel interest-card">
+            <div class="interest-media media-bola">
+              <svg class="media-art ball-white" viewBox="0 0 10 10" aria-hidden="true"><use href="#pixel-ball"/></svg>
+              <span class="media-shadow" aria-hidden="true"></span>
+            </div>
+            <div class="interest-body">
+              <h3>Main bola</h3>
+              <p>Berlari di lapangan luas, mengejar bola, dan mencetak gol.</p>
+              <span class="card-tag">Mode: Lapangan</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAVORITE WEBSITES -->
+    <section class="content-section" id="favorites">
+      <div class="section-shell">
+        <div class="section-heading">
+          <h2>Website favoritku</h2>
+          <p class="heading-aside">Tempat yang paling sering aku kunjungi.</p>
+        </div>
+        <div class="favorite-list">
+          <a class="panel favorite-item" href="https://www.instagram.com/90chy?evlk=MWJmMzUydWVsMThnZw==" target="_blank" rel="noopener noreferrer">
+            <span class="favorite-name"><img src="instagram.jpg" width="56" height="56" alt="" class="favorite-logo"> Instagram</span>
+            <span class="favorite-description">Foto, cerita, dan inspirasi</span>
+            <span class="favorite-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="section-shell contact-inner">
+        <h2>Mau ngobrol?</h2>
+        <p class="contact-copy">Aku senang berkenalan, tukar cerita, atau ajak main bareng. Temui aku di Instagram.</p>
+        <div class="contact-links">
+          <a class="mc-button" href="https://www.instagram.com/90chy?evlk=MWJmMzUydWVsMThnZw==" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+        <svg class="contact-gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">
+          <g fill="#4eeedd">
+            <rect x="3" y="0" width="2" height="1"/><rect x="2" y="1" width="4" height="1"/>
+            <rect x="1" y="2" width="6" height="1"/><rect x="0" y="3" width="8" height="2"/>
+            <rect x="1" y="5" width="6" height="1"/><rect x="2" y="6" width="4" height="1"/>
+            <rect x="3" y="7" width="2" height="1"/>
+          </g>
+          <g fill="#ffffff"><rect x="3" y="1" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/></g>
+          <g fill="#1fb5a7"><rect x="5" y="4" width="2" height="1"/><rect x="4" y="5" width="2" height="1"/><rect x="4" y="6" width="1" height="1"/></g>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home" aria-label="Kembali ke atas"><span>S</span></a>
+    <p>Dibuat dengan sepenuh hati oleh Sani</p>
+    <a href="#home">Kembali ke atas ↑</a>
+  </footer>
+
+  <script>
+    (() => {
+      const deck = document.getElementById("photoDeck");
+      const cards = Array.from(deck.querySelectorAll(".photo-card"));
+      const counter = document.getElementById("photoCounter");
+      const total = cards.length;
+      const DURATION = 400;
+
+      let current = 0;
+      let busy = false;
+      let startX = null;
+      let dragX = 0;
+
+      function layout() {
+        cards.forEach((card, i) => {
+          card.dataset.pos = (i - current + total) % total;
+        });
+        counter.textContent =
+          String(current + 1).padStart(2, "0") + " / " + String(total).padStart(2, "0");
+      }
+
+      function go(direction) {
+        if (busy) return;
+        busy = true;
+
+        if (direction === 1) {
+          const top = cards[current];
+          top.style.removeProperty("transform");
+          top.style.removeProperty("transition");
+          top.style.setProperty("--fly", -1);
+          top.classList.add("fly-out");
+          current = (current + 1) % total;
+          layout();
+          setTimeout(() => {
+            top.classList.remove("fly-out");
+            busy = false;
+          }, DURATION);
+        } else {
+          const index = (current - 1 + total) % total;
+          const incoming = cards[index];
+          incoming.style.transition = "none";
+          incoming.style.setProperty("--fly", -1);
+          incoming.classList.add("fly-out");
+          void incoming.offsetWidth;
+          incoming.style.removeProperty("transition");
+          incoming.classList.remove("fly-out");
+          current = index;
+          layout();
+          setTimeout(() => { busy = false; }, DURATION);
+        }
+      }
+
+      document.getElementById("prevPhoto").addEventListener("click", () => go(-1));
+      document.getElementById("nextPhoto").addEventListener("click", () => go(1));
+
+      deck.addEventListener("pointerdown", (event) => {
+        if (event.target.closest("button") || busy) return;
+        startX = event.clientX;
+        dragX = 0;
+        deck.setPointerCapture(event.pointerId);
+      });
+
+      deck.addEventListener("pointermove", (event) => {
+        if (startX === null) return;
+        dragX = event.clientX - startX;
+        const top = cards[current];
+        top.style.transition = "none";
+        top.style.transform = "translateX(" + dragX + "px) rotate(" + dragX / 18 + "deg)";
+      });
+
+      function release() {
+        if (startX === null) return;
+        const top = cards[current];
+        top.style.removeProperty("transition");
+        top.style.removeProperty("transform");
+        const moved = dragX;
+        startX = null;
+        dragX = 0;
+        if (Math.abs(moved) > 60) go(moved < 0 ? 1 : -1);
+      }
+
+      deck.addEventListener("pointerup", release);
+      deck.addEventListener("pointercancel", release);
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") go(-1);
+        if (event.key === "ArrowRight") go(1);
+      });
+
+      layout();
+    })();
+  </script>
+</body>
+</html>
