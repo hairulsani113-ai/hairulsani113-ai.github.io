@@ -442,7 +442,13 @@ h2 {
   box-shadow: inset 0 8px 0 var(--grass-dark);
 }
 
-.contact-inner { min-height: 430px; position: relative; padding-top: 80px; padding-bottom: 80px; }
+.contact-inner { position: relative; padding-top: 80px; padding-bottom: 64px; }
+.contact-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 64px;
+  align-items: center;
+}
 .contact-inner h2 { font-size: clamp(1.6rem, 4vw, 2.8rem); }
 .contact-copy {
   max-width: 430px;
@@ -454,8 +460,8 @@ h2 {
 .contact-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 32px; }
 
 .contact-photo {
-  width: min(300px, 100%);
-  margin: 56px 0 0;
+  width: 100%;
+  margin: 0;
   border: 12px solid var(--stone);
   outline: 4px solid var(--black);
   background: var(--dirt-dark);
@@ -464,11 +470,10 @@ h2 {
 .contact-photo img { width: 100%; height: auto; display: block; }
 
 .contact-gem {
-  position: absolute;
-  top: 90px;
-  right: 80px;
-  width: 200px;
-  height: 200px;
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 64px auto 0;
 }
 
 .site-footer {
@@ -520,8 +525,10 @@ h2 {
   .favorite-description { grid-column: 1; }
   .favorite-arrow { grid-column: 2; grid-row: 1 / span 2; }
 
-  .contact-inner { min-height: 380px; padding-top: 60px; padding-bottom: 60px; }
-  .contact-gem { top: auto; bottom: 20px; right: -30px; width: 130px; height: 130px; opacity: 0.85; }
+  .contact-inner { padding-top: 60px; padding-bottom: 48px; }
+  .contact-layout { grid-template-columns: 1fr; gap: 40px; }
+  .contact-photo { max-width: 280px; }
+  .contact-gem { width: 96px; height: 96px; margin-top: 48px; }
 
   .site-footer { flex-wrap: wrap; padding: 20px; }
 }
